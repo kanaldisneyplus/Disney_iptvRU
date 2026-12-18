@@ -1,4 +1,8 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=2000000
-https://vsd93.okcdn.ru/hls/19777162709550.m3u8/sig/N42TViHOa_w/expires/1797677753575/srcIp/10.218.83.207/urls/178.237.23.87/clientType/36/srcAg/CHROME/mid/17167456945966/video.m3u8?p
+#EXT-X-TARGETDURATION:10
+#EXT-X-MEDIA-SEQUENCE:0
+#EXTINF:10.0,
+https://raw.githubusercontent.com/kanaldisneyplus/Disney_iptvRU/main/offline.ts
+#EXTINF:10.0,
+https://raw.githubusercontent.com/kanaldisneyplus/Disney_iptvRU/main/offline.ts
